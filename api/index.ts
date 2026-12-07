@@ -1,4 +1,4 @@
 // @ts-ignore
-import app from "./server.mjs";
+import app from "../artifacts/api-server/dist/app.mjs";
 
 export default app;
