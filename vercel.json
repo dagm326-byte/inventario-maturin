@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "pnpm install --frozen-lockfile",
-  "buildCommand": "pnpm --filter @workspace/inventario build",
+  "buildCommand": "pnpm --filter @workspace/inventario build && pnpm --filter @workspace/api-server exec node -e \"import('esbuild').then(es => es.build({ entryPoints: ['src/app.ts'], bundle: true, platform: 'node', format: 'esm', outfile: '../../api/server.mjs', external: ['express', 'cors', 'pino', 'pino-http', 'cookie-parser', 'pg', 'postgres', 'drizzle-orm', 'zod'] })).catch(e => { console.error(e); process.exit(1); })\"",
   "outputDirectory": "artifacts/inventario/dist/public",
   "rewrites": [
     {
