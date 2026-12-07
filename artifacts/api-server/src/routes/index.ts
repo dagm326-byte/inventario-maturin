@@ -1,9 +1,9 @@
 import { Router, type IRouter } from "express";
-import healthRouter from "./health";
-import productsRouter from "./products";
-import salesRouter from "./sales";
-import bcvRouter from "./bcv";
-import dashboardRouter from "./dashboard";
+import healthRouter from "./health.js";
+import productsRouter from "./products.js";
+import salesRouter from "./sales.js";
+import bcvRouter from "./bcv.js";
+import dashboardRouter from "./dashboard.js";
 
 const router: IRouter = Router();
 
